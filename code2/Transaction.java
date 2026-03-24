@@ -1,0 +1,17 @@
+public class Transaction {
+    String type;
+    String stockSymbol;
+    int quantity;
+    double price;
+
+    public Transaction(String type, String stockSymbol, int quantity, double price) {
+        this.type = type;
+        this.stockSymbol = stockSymbol;
+        this.quantity = quantity;
+        this.price = price;
+    }
+
+    public void show() {
+        System.out.println(type + " " + quantity + " of " + stockSymbol + " @ " + price);
+    }
+}
